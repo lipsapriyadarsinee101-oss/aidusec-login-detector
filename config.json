@@ -1,0 +1,8 @@
+{
+  "threshold": 40,
+  "min_history": 10,
+  "window_minutes": 10,
+  "failure_count": 5,
+  "spray_users": 5,
+  "country_minutes": 30
+}
