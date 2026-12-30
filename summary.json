@@ -1,0 +1,54 @@
+{
+  "events": 49834,
+  "users": 400,
+  "start": "2026-11-01T00:02:33Z",
+  "end": "2026-11-30T23:59:45Z",
+  "invalid_ip_events": 30,
+  "alerts": 551,
+  "alert_rate": 0.011057,
+  "alert_results": {
+    "success": 49,
+    "fail": 502
+  },
+  "score_distribution": {
+    "0": 49076,
+    "10": 2,
+    "20": 181,
+    "30": 24,
+    "50": 4,
+    "65": 7,
+    "75": 91,
+    "80": 1,
+    "85": 2,
+    "100": 446
+  },
+  "threshold_sensitivity": {
+    "30": 575,
+    "40": 551,
+    "50": 551,
+    "60": 547,
+    "70": 540,
+    "80": 449
+  },
+  "alert_signals": {
+    "new_device": 547,
+    "new_country": 546,
+    "new_agent": 539,
+    "combined_novelty": 546,
+    "recent_failures": 250,
+    "success_after_failures": 10,
+    "scripted_client": 526,
+    "password_only_context": 49,
+    "ip_many_accounts": 201
+  },
+  "cold_start_events": 4127,
+  "config": {
+    "threshold": 40,
+    "min_history": 10,
+    "window_minutes": 10,
+    "failure_count": 5,
+    "spray_users": 5,
+    "country_minutes": 30
+  },
+  "input_sha256": "daaf47e12333ec459cd77ee6dc402b5702688891db6559d64d9e7e606da4cb7e"
+}
